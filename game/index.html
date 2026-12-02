@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Loop — Top-Down Racing</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0c0f14;
+    overflow: hidden;
+    font-family: "Segoe UI", Verdana, sans-serif;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    background: #10131a;
+    box-shadow: 0 0 60px rgba(255, 90, 20, 0.18), 0 0 0 1px #232833;
+    cursor: default;
+  }
+  #hint {
+    position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #5a6474; font-size: 12px; letter-spacing: 0.08em;
+    pointer-events: none; user-select: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="hint">EMBER LOOP &middot; ARROWS / WASD TO DRIVE &middot; M MUTE &middot; R RESTART &middot; ESC MENU</div>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
